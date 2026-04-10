@@ -12,8 +12,8 @@ Coldset inks play a vital role in high-volume newspaper printing due to their fa
 
 - **Sample Report:** https://www.24chemicalresearch.com/download-sample/265013/global-news-ink-coldset-market-2024-2030-918  
 - **Full Report:** https://www.24chemicalresearch.com/reports/265013/global-news-ink-coldset-market-2024-2030-918  
+<img width="1536" height="1024" alt="20260410_1652_Image Generation_simple_compose_01knvj1ne8fhq9p65wvhhzwmd1 (1)" src="https://github.com/user-attachments/assets/16ad564c-5dd4-450f-8cc8-29d72bba2221" />
 
-<img width="1536" height="1024" alt="20260410_1628_Image Generation_simple_compose_01knvgnddherv9ej506rzaw81s (1)" src="https://github.com/user-attachments/assets/4a49e16b-4e4c-4208-a7d1-282873d6b820" />
 
 ## Market Dynamics
 
